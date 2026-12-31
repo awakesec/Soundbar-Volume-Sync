@@ -37,7 +37,7 @@ You need:
 
 ```bash
 git clone <this repo's URL>
-cd TCL-Android-TV
+cd Soundbar-Volume-Sync
 echo "sdk.dir=$HOME/Library/Android/sdk" > local.properties
 ./gradlew :soundbar-volume-sync:testDebugUnitTest :soundbar-volume-sync:assembleDebug
 ```
