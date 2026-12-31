@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bar_label">Soundbar Volume Sync volume bar</string>
+    <string name="bar_description">Shows your Sonos volume over the TV\'s own volume display while the sound output is Optical. It can\'t see button presses or read what is on the screen.</string>
+</resources>

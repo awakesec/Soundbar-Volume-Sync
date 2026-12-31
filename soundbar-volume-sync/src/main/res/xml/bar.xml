@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Asks for no events, no keys and no screen contents: only an overlay window. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/bar_description"
+    android:accessibilityFeedbackType="feedbackVisual"
+    android:canRetrieveWindowContent="false" />
